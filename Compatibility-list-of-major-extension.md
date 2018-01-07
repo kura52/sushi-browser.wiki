@@ -1,4 +1,3 @@
-# Compatibility list of major extension  
 Note: When using Chorme Extension, browser behavior may become unstable.
 
 | Status | Extension | Comment |
