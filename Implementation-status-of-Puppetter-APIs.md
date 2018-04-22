@@ -25,6 +25,7 @@ Note: Some behavior is different from puppeteer.
 |○|page.content()|
 |○|page.cookies(...urls)|
 |○|page.deleteCookie(...cookies)|
+|○|page.evaluate(pageFunction, ...args)|
 |○|page.focus(selector)|
 |○|page.frames()|
 |○|page.goBack(options)|
@@ -132,7 +133,6 @@ Note: Some behavior is different from puppeteer.
 |☓|page.coverage|
 |☓|page.emulate(options)|
 |☓|page.emulateMedia(mediaType)|
-|☓|page.evaluate(pageFunction, ...args)|
 |☓|page.evaluateHandle(pageFunction, ...args)|
 |☓|page.evaluateOnNewDocument(pageFunction, ...args)|
 |☓|page.exposeFunction(name, puppeteerFunction)|
