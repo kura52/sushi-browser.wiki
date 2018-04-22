@@ -2,7 +2,7 @@ For details of puppeteer api, please see [https://github.com/GoogleChrome/puppet
 
 Note: Some behavior is different from puppeteer.
 
-| Status | Extension |
+| Status | API |
 |:-----------:|------------|
 |○|puppeteer.launch([options])|
 |○|browser.newPage()|
